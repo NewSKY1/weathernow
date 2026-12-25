@@ -2,6 +2,8 @@
 
 Week 1 of my SkillMe Full Stack internship: a static, responsive layout built with HTML and CSS.
 
+**Live demo:** https://newsky1.github.io/weathernow/
+
 ## Features
 - Labelled city search form
 - Current weather card (temperature, condition, wind, humidity)
