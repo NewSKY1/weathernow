@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WeatherNow: City Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="dashboard">
+    <header class="top-bar">
+      <h1 class="brand">WeatherNow</h1>
+      <form class="search-form" role="search">
+        <label for="city-input">City</label>
+        <input type="text" id="city-input" name="city" placeholder="e.g. Accra" autocomplete="off">
+        <button type="submit">Search</button>
+      </form>
+    </header>
+
+    <section class="current-card" aria-labelledby="city-name">
+      <div>
+        <h2 id="city-name" class="city-name">Kumasi</h2>
+        <p class="current-temp">31°C</p>
+        <p class="current-condition">Sunny</p>
+      </div>
+      <p class="current-icon" aria-hidden="true">☀️</p>
+      <dl class="current-details">
+        <div><dt>Wind</dt><dd class="current-wind">8 km/h</dd></div>
+        <div><dt>Humidity</dt><dd class="current-humidity">58%</dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="forecast-title">
+      <h2 id="forecast-title" class="section-title">7-day forecast</h2>
+      <ul class="forecast-row">
+        <li class="forecast-card">
+          <p class="forecast-day">Today</p>
+          <p class="forecast-icon" role="img" aria-label="Sunny">☀️</p>
+          <p class="forecast-temps"><span class="temp-max">32°</span> <span class="temp-min">22°</span></p>
+        </li>
+        <li class="forecast-card">
+          <p class="forecast-day">Sat</p>
+          <p class="forecast-icon" role="img" aria-label="Partly cloudy">⛅</p>
+          <p class="forecast-temps"><span class="temp-max">31°</span> <span class="temp-min">22°</span></p>
+        </li>
+        <li class="forecast-card">
+          <p class="forecast-day">Sun</p>
+          <p class="forecast-icon" role="img" aria-label="Sunny">☀️</p>
+          <p class="forecast-temps"><span class="temp-max">33°</span> <span class="temp-min">21°</span></p>
+        </li>
+        <li class="forecast-card">
+          <p class="forecast-day">Mon</p>
+          <p class="forecast-icon" role="img" aria-label="Cloudy">☁️</p>
+          <p class="forecast-temps"><span class="temp-max">30°</span> <span class="temp-min">22°</span></p>
+        </li>
+        <li class="forecast-card">
+          <p class="forecast-day">Tue</p>
+          <p class="forecast-icon" role="img" aria-label="Rain">🌧️</p>
+          <p class="forecast-temps"><span class="temp-max">28°</span> <span class="temp-min">21°</span></p>
+        </li>
+        <li class="forecast-card">
+          <p class="forecast-day">Wed</p>
+          <p class="forecast-icon" role="img" aria-label="Partly cloudy">⛅</p>
+          <p class="forecast-temps"><span class="temp-max">30°</span> <span class="temp-min">22°</span></p>
+        </li>
+        <li class="forecast-card">
+          <p class="forecast-day">Thu</p>
+          <p class="forecast-icon" role="img" aria-label="Sunny">☀️</p>
+          <p class="forecast-temps"><span class="temp-max">32°</span> <span class="temp-min">21°</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <p class="note">Sample data for layout only.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
